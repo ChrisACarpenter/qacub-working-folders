@@ -1,0 +1,4 @@
+# Worktree subdirectories are git worktrees of SMARTeacher/qacub, not tracked here.
+# The outer repo only tracks metadata (README, this gitignore, index files).
+bonfire-q*/
+qacub-*/
